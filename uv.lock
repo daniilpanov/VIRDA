@@ -1257,15 +1257,17 @@ wheels = [
 
 [[package]]
 name = "pyvistaqt"
-version = "0.13.2"
+version = "0.14.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
+    { name = "numpy" },
     { name = "pyvista" },
     { name = "qtpy" },
+    { name = "scooby" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/a2/ac/cc744f1a68de13208bf188dbf39164d6cbfb68bf816ef79cf3111fd66d87/pyvistaqt-0.13.2.tar.gz", hash = "sha256:82aef38012e3110fbe9a3aa92feb8175142cbcee0ae167cd99068c697dce81e1", size = 584322, upload-time = "2026-11-02T15:21:14.678Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/06/5a/2e8c6eb201ea482882c5644a30dfb295fd356d13645c2b8bcf5da12f5530/pyvistaqt-0.14.2.tar.gz", hash = "sha256:2dc6ed23a6f65dbe79c668b1e94810d942f73400e76f1ad9adbf1cf1aa341bfa", size = 608951, upload-time = "2026-12-16T17:53:27.283Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/f2/de/d474a74dc80552c08af1a980a86ba6cb0777c2d12a5fccc3e9145374f08b/pyvistaqt-0.13.2-py3-none-any.whl", hash = "sha256:158b986e24c38984794ad707f263218d3fdfb3f4c0c1ae9f6683d7eddc43071c", size = 142555, upload-time = "2026-11-02T15:21:12.884Z" },
+    { url = "https://files.pythonhosted.org/packages/e7/b6/af912fb85b37a9454cd51f1a763d652f9eef849a7aa787e4679a10518ec7/pyvistaqt-0.14.2-py3-none-any.whl", hash = "sha256:a034a348d2987ef61f45bd010ce645703c56d8833929fe4543256925b3160c2c", size = 147487, upload-time = "2026-12-16T17:53:25.709Z" },
 ]
 
 [[package]]
